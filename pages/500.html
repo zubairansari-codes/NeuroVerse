@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Error | NeuroVerse</title>
+    <meta name="robots" content="noindex, nofollow">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <div class="min-h-screen flex items-center justify-center px-6">
+        <div class="text-center max-w-2xl">
+            <div class="w-24 h-24 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center mx-auto mb-8">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+            </div>
+            
+            <h1 class="font-heading text-6xl md:text-8xl font-bold mb-4">500</h1>
+            <h2 class="font-heading text-2xl md:text-3xl font-semibold mb-6">Server Error</h2>
+            <p class="text-muted text-lg mb-8 max-w-md mx-auto">
+                Something went wrong on our end. Our team has been notified and is working to fix the issue.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    Try Again
+                </a>
+                <a href="/contact" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    Contact Support
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

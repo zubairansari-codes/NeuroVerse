@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy Architecture | NeuroVerse</title>
+    <meta name="description" content="Hybrid-Dynamic power architecture designed for ~₹5/unit target electricity cost. Energy-first approach to AI data center economics in India.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-compute font-medium">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-compute font-medium">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-energy font-mono text-sm mb-4">ENERGY ARCHITECTURE</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    Why Energy Economics<br>Define AI Infrastructure
+                </h1>
+                <p class="text-xl text-muted">
+                    In AI data centers, energy costs represent 40-60% of operational expenses. NeuroVerse's Hybrid-Dynamic power architecture is designed to deliver a structural cost advantage.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">The Uttarakhand Tariff Reality</h2>
+                    <p class="text-muted mb-6">
+                        Industrial power tariffs in India vary significantly by state, time-of-day, and consumption pattern. Uttarakhand offers competitive base rates, but peak-hour pricing can erode margins for 24/7 compute operations.
+                    </p>
+                    <p class="text-muted mb-6">
+                        Most data centers accept grid dependency as inevitable. We engineered around it.
+                    </p>
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h3 class="font-semibold mb-4">Standard Grid Tariff Structure</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center py-2 border-b border-white/5">
+                                <span class="text-muted">Off-Peak (22:00 - 06:00)</span>
+                                <span class="font-mono">₹5.50/kWh</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-white/5">
+                                <span class="text-muted">Normal (06:00 - 18:00)</span>
+                                <span class="font-mono">₹7.00/kWh</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="text-muted">Peak (18:00 - 22:00)</span>
+                                <span class="font-mono text-red-400">₹9.50/kWh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">The NeuroVerse Approach</h2>
+                    <p class="text-muted mb-6">
+                        Rather than accepting grid dependency, NeuroVerse is engineered around a Hybrid-Dynamic architecture that combines multiple power sources, each optimized for specific time windows.
+                    </p>
+                    <div class="bg-gradient-to-br from-energy/10 to-compute/10 border border-energy/30 rounded-xl p-6">
+                        <h3 class="font-semibold mb-4 text-energy">Target Blended Cost</h3>
+                        <div class="flex items-end gap-4 mb-4">
+                            <span class="font-mono text-5xl font-bold text-energy">~₹5.0</span>
+                            <span class="text-muted mb-2">/kWh average</span>
+                        </div>
+                        <p class="text-sm text-muted">
+                            Approximately 30% below industry average through strategic source switching and thermal storage.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hybrid-Dynamic Mix -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Hybrid-Dynamic Energy Mix</h2>
+                <p class="text-muted text-lg max-w-2xl mx-auto">Three integrated power sources, intelligently managed across the 24-hour cycle.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 mb-16">
+                <!-- Grid Power -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-compute/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Grid Power</h3>
+                    <p class="text-muted mb-4">State electricity board connection with dedicated HT line. Primary source during off-peak hours when rates are lowest.</p>
+                    <div class="pt-4 border-t border-white/10">
+                        <p class="text-sm text-muted mb-1">Optimal Usage</p>
+                        <p class="font-mono text-compute">22:00 - 06:00</p>
+                    </div>
+                </div>
+                
+                <!-- Solar -->
+                <div class="bg-rack border border-energy/30 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-energy/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Group Captive Solar</h3>
+                    <p class="text-muted mb-4">Equity stake in solar generation facility under Group Captive model. Fixed-cost power during daylight hours.</p>
+                    <div class="pt-4 border-t border-white/10">
+                        <p class="text-sm text-muted mb-1">Generation Window</p>
+                        <p class="font-mono text-energy">06:00 - 18:00</p>
+                    </div>
+                </div>
+                
+                <!-- TES -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-white/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Thermal Energy Storage</h3>
+                    <p class="text-muted mb-4">Ice-based thermal storage charges during off-peak, discharges cooling capacity during peak pricing windows.</p>
+                    <div class="pt-4 border-t border-white/10">
+                        <p class="text-sm text-muted mb-1">Discharge Window</p>
+                        <p class="font-mono">18:00 - 22:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 24-Hour Energy Optimization Strategy -->
+    <section class="py-20 border-b border-white/10 bg-gradient-to-b from-transparent via-energy/5 to-transparent">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">24-Hour Energy Optimization Strategy</h2>
+                <p class="text-muted text-lg max-w-3xl mx-auto">Time-of-Day tariff arbitrage combined with Thermal Energy Storage. TES shifts cooling energy across tariff windows; compute workloads remain continuous.</p>
+            </div>
+            
+            <div class="bg-rack border border-white/10 rounded-2xl p-8 overflow-x-auto mb-8">
+                <table class="w-full min-w-[700px]">
+                    <thead>
+                        <tr class="border-b border-white/10">
+                            <th class="text-left py-4 px-4 font-semibold">Time Block</th>
+                            <th class="text-left py-4 px-4 font-semibold">Compute Power</th>
+                            <th class="text-left py-4 px-4 font-semibold">Cooling Strategy</th>
+                            <th class="text-left py-4 px-4 font-semibold">Grid Tariff Window</th>
+                            <th class="text-left py-4 px-4 font-semibold">Optimization Logic</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-white/5">
+                            <td class="py-4 px-4 font-mono text-sm">00:00 - 06:00</td>
+                            <td class="py-4 px-4">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 rounded-full text-compute text-sm">
+                                    <span class="w-2 h-2 bg-compute rounded-full"></span>
+                                    Grid (Off-Peak)
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-sm text-muted">Chillers + TES Charging</td>
+                            <td class="py-4 px-4 text-sm">Off-Peak</td>
+                            <td class="py-4 px-4 text-xs text-muted">Lowest tariff window—charge TES for later use</td>
+                        </tr>
+                        <tr class="border-b border-white/5">
+                            <td class="py-4 px-4 font-mono text-sm">06:00 - 12:00</td>
+                            <td class="py-4 px-4">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 bg-energy/20 rounded-full text-energy text-sm">
+                                    <span class="w-2 h-2 bg-energy rounded-full"></span>
+                                    Solar + Grid Backup
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-sm text-muted">Chillers + TES Charging</td>
+                            <td class="py-4 px-4 text-sm">Normal</td>
+                            <td class="py-4 px-4 text-xs text-muted">Solar generation begins—continue TES charging</td>
+                        </tr>
+                        <tr class="border-b border-white/5">
+                            <td class="py-4 px-4 font-mono text-sm">12:00 - 18:00</td>
+                            <td class="py-4 px-4">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 bg-energy/20 rounded-full text-energy text-sm">
+                                    <span class="w-2 h-2 bg-energy rounded-full"></span>
+                                    Solar + Grid Backup
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-sm text-muted">Chillers + TES Charging</td>
+                            <td class="py-4 px-4 text-sm">Normal</td>
+                            <td class="py-4 px-4 text-xs text-muted">Peak solar generation—maximize TES charge</td>
+                        </tr>
+                        <tr class="border-b border-white/5">
+                            <td class="py-4 px-4 font-mono text-sm">18:00 - 22:00</td>
+                            <td class="py-4 px-4">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 bg-white/20 rounded-full text-white text-sm">
+                                    <span class="w-2 h-2 bg-white rounded-full"></span>
+                                    Grid (Peak Tariff)
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-sm text-muted">TES Discharge (Primary)</td>
+                            <td class="py-4 px-4 text-sm">Peak</td>
+                            <td class="py-4 px-4 text-xs text-muted">Highest tariff—use stored cooling to minimize grid draw</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-mono text-sm">22:00 - 24:00</td>
+                            <td class="py-4 px-4">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 rounded-full text-compute text-sm">
+                                    <span class="w-2 h-2 bg-compute rounded-full"></span>
+                                    Grid (Off-Peak)
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-sm text-muted">Chillers + TES Charging</td>
+                            <td class="py-4 px-4 text-sm">Off-Peak</td>
+                            <td class="py-4 px-4 text-xs text-muted">Return to off-peak tariff—resume TES charging</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="bg-rack border border-energy/30 rounded-xl p-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <p class="font-semibold mb-1">Target Blended Electricity Cost</p>
+                        <p class="text-muted text-sm">Projected cost based on hybrid mix of grid power (Time-of-Day tariffs), group captive solar, and thermal energy storage optimization</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-mono text-4xl font-bold text-energy">~₹5.0–5.1/kWh</p>
+                        <p class="text-xs text-muted mt-1">vs ~₹7.2/kWh unoptimized grid-only</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TES Deep Dive -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-energy font-mono text-sm mb-4">THERMAL ENERGY STORAGE</p>
+                    <h2 class="font-heading text-3xl font-bold mb-6">Shifting Cooling Load Away from Peak Hours</h2>
+                    <p class="text-muted mb-6">
+                        Thermal Energy Storage (TES) uses off-peak electricity to create ice, then uses that stored cooling capacity during peak pricing windows. This effectively time-shifts our cooling load to when power is cheapest.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-compute/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">Charge Cycle (22:00 - 06:00)</p>
+                                <p class="text-sm text-muted">Chillers run at high efficiency during cool nighttime hours, producing ice at off-peak rates.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-energy/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">Discharge Cycle (18:00 - 22:00)</p>
+                                <p class="text-sm text-muted">Stored ice provides cooling, dramatically reducing grid draw during peak tariff hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">TES Impact Analysis</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-muted">Peak Hour Grid Dependency</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="flex-1">
+                                    <div class="h-3 bg-surface rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-green-500 to-green-400 rounded-full" style="width: 25%"></div>
+                                    </div>
+                                </div>
+                                <span class="font-mono text-green-400 w-16 text-right">-75%</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-muted">Cooling OPEX Reduction</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="flex-1">
+                                    <div class="h-3 bg-surface rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-energy to-energy/70 rounded-full" style="width: 40%"></div>
+                                    </div>
+                                </div>
+                                <span class="font-mono text-energy w-16 text-right">40%</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-muted">Chiller Efficiency Gain</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="flex-1">
+                                    <div class="h-3 bg-surface rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-compute to-compute/70 rounded-full" style="width: 15%"></div>
+                                    </div>
+                                </div>
+                                <span class="font-mono text-compute w-16 text-right">+15%</span>
+                            </div>
+                            <p class="text-xs text-muted mt-1">Nighttime operation = lower ambient temperature = higher COP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Comparison -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Target Blended Cost Model</h2>
+                <p class="text-muted text-lg max-w-3xl mx-auto">Projected electricity cost based on hybrid mix of grid power (Time-of-Day tariffs), group captive solar, and thermal energy storage optimization.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">NeuroVerse Target Model</h3>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between items-center p-4 bg-surface rounded-lg">
+                            <span class="text-muted">Grid (Off-Peak)</span>
+                            <span class="font-mono text-compute">~33%</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface rounded-lg">
+                            <span class="text-muted">Solar (Group Captive)</span>
+                            <span class="font-mono text-energy">~42%</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface rounded-lg">
+                            <span class="text-muted">TES + Grid (Peak Mitigation)</span>
+                            <span class="font-mono">~17%</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface rounded-lg">
+                            <span class="text-muted">Grid (Normal)</span>
+                            <span class="font-mono">~8%</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/10">
+                        <div class="flex justify-between items-center">
+                            <span class="font-semibold">Target Blended Cost</span>
+                            <span class="font-mono text-3xl font-bold text-energy">~₹5.0–5.1/kWh</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">Unoptimized Grid-Only Model</h3>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between items-center p-4 bg-surface rounded-lg">
+                            <span class="text-muted">Grid (Industrial HT Tariff)</span>
+                            <span class="font-mono">100%</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface/50 rounded-lg">
+                            <span class="text-muted text-sm">No solar integration</span>
+                            <span class="font-mono text-sm text-muted">—</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface/50 rounded-lg">
+                            <span class="text-muted text-sm">No TES optimization</span>
+                            <span class="font-mono text-sm text-muted">—</span>
+                        </div>
+                        <div class="flex justify-between items-center p-4 bg-surface/50 rounded-lg">
+                            <span class="text-muted text-sm">No tariff arbitrage</span>
+                            <span class="font-mono text-sm text-muted">—</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/10">
+                        <div class="flex justify-between items-center">
+                            <span class="font-semibold">Typical Cost</span>
+                            <span class="font-mono text-3xl font-bold text-red-400">~₹7.2/kWh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-gradient-to-r from-energy/10 to-compute/10 border border-energy/30 rounded-2xl p-8 text-center">
+                <p class="text-muted mb-2">Projected Cost Advantage</p>
+                <p class="font-mono text-5xl font-bold text-energy mb-2">~30%</p>
+                <p class="text-sm text-muted">Reduction compared to unoptimized, grid-only industrial data centers under Uttarakhand HT tariffs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Energy Economics Define AI Infrastructure Returns</h2>
+            <p class="text-muted text-lg mb-10">Our hybrid-dynamic architecture isn't just about cost savings—it's about building a structural moat that protects margins as AI compute scales.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="investors.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    View Investment Case
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    Request Technical Details
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

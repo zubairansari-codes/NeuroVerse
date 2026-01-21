@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investors | NeuroVerse</title>
+    <meta name="description" content="₹105 Crore AI Data Center investment opportunity. Phase-wise deployment, energy moat economics, and infrastructure-grade returns.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="investors.html" class="text-sm text-compute font-medium">Investors</a>
+                    <a href="about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="investors.html" class="block py-2 text-compute font-medium">Investors</a>
+                <a href="about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-energy font-mono text-sm mb-4">INVESTMENT OVERVIEW</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    Infrastructure-Grade<br>AI Investment Opportunity
+                </h1>
+                <p class="text-xl text-muted">
+                    ₹105 Crore AI data center project with Phase-1 under development. Disciplined execution strategy designed to capture India's growing AI compute demand.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Snapshot -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-heading text-3xl font-bold mb-12 text-center">Project Snapshot</h2>
+            
+            <div class="grid md:grid-cols-4 gap-6 mb-12">
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <p class="font-mono text-4xl font-bold text-energy mb-2">₹105Cr</p>
+                    <p class="text-muted text-sm">Total Project Value</p>
+                </div>
+                <div class="bg-rack border border-green-500/30 rounded-xl p-6 text-center">
+                    <p class="font-mono text-4xl font-bold text-compute mb-2">₹55Cr</p>
+                    <p class="text-muted text-sm">Phase-1 (IN DEVELOPMENT)</p>
+                </div>
+                <div class="bg-rack border border-energy/30 rounded-xl p-6 text-center">
+                    <p class="font-mono text-4xl font-bold text-energy mb-2">₹50Cr</p>
+                    <p class="text-muted text-sm">Phase-2 (EXPANSION)</p>
+                </div>
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <p class="font-mono text-4xl font-bold mb-2">30%+</p>
+                    <p class="text-muted text-sm">Energy Cost Advantage</p>
+                </div>
+            </div>
+            
+            <div class="bg-gradient-to-r from-green-500/10 via-energy/10 to-compute/10 border border-white/10 rounded-2xl p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-heading text-xl font-semibold mb-4">Investment Thesis</h3>
+                        <div class="space-y-3 text-muted">
+                            <p>India's AI compute demand is growing exponentially while supply remains constrained. Hyperscalers focus on Tier-1 cities with high real estate and energy costs.</p>
+                            <p>NeuroVerse addresses this gap with a differentiated approach: AI infrastructure engineered in a strategic location with structural cost advantages.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-xl font-semibold mb-4">Key Investment Highlights</h3>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-sm">Phase-1 under development—execution risk being managed</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-sm">Energy architecture designed for 30%+ opex advantage</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-sm">Hard asset backing (land, building, equipment)</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-sm">Multiple exit pathways at infrastructure multiples</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase-wise Capex -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-heading text-3xl font-bold mb-12 text-center">Phase-Wise Capital Deployment</h2>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Phase 1 -->
+                <div class="bg-rack border border-compute/30 rounded-2xl p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 rounded-full text-compute text-sm font-medium mb-2">
+                                IN DEVELOPMENT
+                            </span>
+                            <h3 class="font-heading text-2xl font-bold">Phase 1</h3>
+                        </div>
+                        <p class="font-mono text-3xl font-bold text-compute">₹55Cr</p>
+                    </div>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Land & Building</span>
+                            <span class="font-mono">₹12 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Power Infrastructure (HT, DG, TES)</span>
+                            <span class="font-mono">₹15 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Cooling Systems</span>
+                            <span class="font-mono">₹8 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">L40S GPU Infrastructure</span>
+                            <span class="font-mono">₹12 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Networking & Security</span>
+                            <span class="font-mono">₹5 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3">
+                            <span class="text-muted">Working Capital & Contingency</span>
+                            <span class="font-mono">₹3 Cr</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-compute/10 rounded-xl p-4">
+                        <p class="text-sm text-compute">Phase-1 infrastructure under development. Energy systems and data hall construction in progress.</p>
+                    </div>
+                </div>
+                
+                <!-- Phase 2 -->
+                <div class="bg-rack border border-energy/30 rounded-2xl p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <span class="inline-flex items-center gap-2 px-3 py-1 bg-energy/20 rounded-full text-energy text-sm font-medium mb-2">
+                                EXPANSION
+                            </span>
+                            <h3 class="font-heading text-2xl font-bold">Phase 2</h3>
+                        </div>
+                        <p class="font-mono text-3xl font-bold text-energy">₹50Cr</p>
+                    </div>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">64× H100 SXM GPUs</span>
+                            <span class="font-mono">₹32 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">400G InfiniBand Network</span>
+                            <span class="font-mono">₹6 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Liquid Cooling Upgrade</span>
+                            <span class="font-mono">₹5 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-white/10">
+                            <span class="text-muted">Power Capacity Expansion</span>
+                            <span class="font-mono">₹4 Cr</span>
+                        </div>
+                        <div class="flex justify-between py-3">
+                            <span class="text-muted">Working Capital & Contingency</span>
+                            <span class="font-mono">₹3 Cr</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-energy/10 rounded-xl p-4">
+                        <p class="text-sm text-energy">Phase-2 capital adds high-margin training capacity to Phase-1 infrastructure foundation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Energy Savings Impact -->
+    <section class="py-20 border-b border-white/10 bg-gradient-to-b from-transparent via-energy/5 to-transparent">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">Energy Savings: The Margin Multiplier</h2>
+                    <p class="text-muted mb-6">
+                        At scale, energy costs dominate data center economics. Our ~₹5/kWh blended cost vs industry average of ₹7.2/kWh creates a structural EBITDA advantage.
+                    </p>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6 mb-6">
+                        <h4 class="font-semibold mb-4">Annual Energy Consumption (Full Capacity)</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">IT Load</span>
+                                <span class="font-mono">1.5 MW</span>
+                            </div>
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">Cooling & Overhead (Target PUE ~1.27)</span>
+                                <span class="font-mono">0.4 MW</span>
+                            </div>
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">Total Load</span>
+                                <span class="font-mono">1.9 MW</span>
+                            </div>
+                            <div class="flex justify-between py-2">
+                                <span class="text-muted">Annual Consumption</span>
+                                <span class="font-mono text-compute">16.64 MWh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-rack border border-energy/30 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">Annual Energy Cost Comparison</h3>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-muted">Industry Standard (₹7.2/kWh)</span>
+                                <span class="font-mono">₹11.35 Cr/year</span>
+                            </div>
+                            <div class="h-4 bg-surface rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-red-500 to-red-400 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-muted">NeuroVerse (₹5/kWh)</span>
+                                <span class="font-mono text-energy">₹7.89 Cr/year</span>
+                            </div>
+                            <div class="h-4 bg-surface rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-energy to-energy/70 rounded-full" style="width: 69%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 pt-6 border-t border-white/10">
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold">Annual Savings</span>
+                            <span class="font-mono text-3xl font-bold text-green-400">₹3.46 Cr</span>
+                        </div>
+                        <p class="text-sm text-muted mt-2">Direct EBITDA contribution from energy cost advantage alone.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EBITDA Logic -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-heading text-3xl font-bold mb-12 text-center">Projected Revenue & EBITDA Framework</h2>
+            
+            <div class="bg-rack border border-white/10 rounded-2xl overflow-hidden">
+                <div class="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10">
+                    <div class="p-8">
+                        <h3 class="font-heading text-xl font-semibold mb-4">Planned Revenue Streams</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-compute rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">GPU-as-a-Service (hourly/monthly)</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-energy rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Training cluster reservations</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-green-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Enterprise dedicated clusters</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-purple-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Managed AI platform services</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <h3 class="font-heading text-xl font-semibold mb-4">Cost Structure</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-muted rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Energy (optimized at ₹5/kWh)</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-muted rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Equipment depreciation (5-7 year)</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-muted rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Operations & maintenance</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-muted rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Personnel & administration</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <h3 class="font-heading text-xl font-semibold mb-4">Margin Drivers</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                </svg>
+                                <p class="text-sm text-muted">Higher utilization = better unit economics</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                </svg>
+                                <p class="text-sm text-muted">Energy moat improves with scale</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                </svg>
+                                <p class="text-sm text-muted">Reserved capacity = predictable revenue</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                </svg>
+                                <p class="text-sm text-muted">Managed services = higher margin</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <p class="text-muted text-sm mb-2">Target Steady-State EBITDA Margin</p>
+                    <p class="font-mono text-4xl font-bold text-energy">40-50%</p>
+                </div>
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <p class="text-muted text-sm mb-2">Target GPU Utilization</p>
+                    <p class="font-mono text-4xl font-bold">75-85%</p>
+                </div>
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <p class="text-muted text-sm mb-2">Payback Period (Est.)</p>
+                    <p class="font-mono text-4xl font-bold text-compute">4-5 Yrs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- De-Risking Strategy -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-heading text-3xl font-bold mb-12 text-center">De-Risking Strategy</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Phase-1 Under Development</h3>
+                    <p class="text-sm text-muted">Phased execution strategy designed to mitigate technology, construction, and operational risks systematically.</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-compute/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Hard Asset Backing</h3>
+                    <p class="text-sm text-muted">Land, building, and equipment provide tangible collateral. Residual value even in downside scenarios.</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-energy/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Policy Tailwinds</h3>
+                    <p class="text-sm text-muted">State incentives, IT/ITES benefits, and national AI mission support align with project objectives.</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Demand Visibility</h3>
+                    <p class="text-sm text-muted">Enterprise and government engagement pipeline provides visibility into potential future demand. Pre-commitments will reduce market risk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exit Logic -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">Exit Pathways</h2>
+                    <p class="text-muted mb-8">
+                        Data center infrastructure trades at premium multiples globally. As India's AI infrastructure matures, multiple exit pathways emerge.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-compute/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="font-mono font-bold text-compute">1</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">Strategic Acquisition</p>
+                                <p class="text-sm text-muted">Hyperscalers, telecom operators, and infrastructure funds actively acquiring Indian data center capacity.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-energy/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="font-mono font-bold text-energy">2</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">Infrastructure REIT</p>
+                                <p class="text-sm text-muted">Data center REITs emerging in India. Platform-level exit at infrastructure multiples.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="font-mono font-bold text-green-400">3</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">Secondary Sale</p>
+                                <p class="text-sm text-muted">PE/infra funds provide liquidity for data center assets once operational with demonstrated cash flows.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">Comparable Transactions</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-surface rounded-xl">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="font-medium">Global DC Acquisitions</span>
+                                <span class="font-mono text-compute">15-20× EBITDA</span>
+                            </div>
+                            <p class="text-xs text-muted">Equinix, Digital Realty comparable deals</p>
+                        </div>
+                        <div class="p-4 bg-surface rounded-xl">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="font-medium">India DC Deals (2023-24)</span>
+                                <span class="font-mono text-energy">10-15× EBITDA</span>
+                            </div>
+                            <p class="text-xs text-muted">CtrlS, Yotta, NTT acquisitions</p>
+                        </div>
+                        <div class="p-4 bg-surface rounded-xl">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="font-medium">AI-Specialized Premium</span>
+                                <span class="font-mono text-green-400">+20-30%</span>
+                            </div>
+                            <p class="text-xs text-muted">GPU-dense facilities command premium</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Discuss Investment Opportunity</h2>
+            <p class="text-muted text-lg mb-10">For qualified investors seeking infrastructure exposure with AI upside. Detailed information memorandum available upon request.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-energy text-void font-semibold rounded-lg hover:bg-energy/90 transition-colors">
+                    Request Information Memorandum
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    Schedule Investor Call
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

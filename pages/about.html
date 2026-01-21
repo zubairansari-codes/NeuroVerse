@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Location | NeuroVerse</title>
+    <meta name="description" content="Selaqui, Dehradun - strategic location for AI infrastructure. Policy benefits, climate advantages, and connectivity to Delhi NCR.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="about.html" class="text-sm text-compute font-medium">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="about.html" class="block py-2 text-compute font-medium">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-compute font-mono text-sm mb-4">ABOUT NEUROVERSE</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    Strategic Location.<br>Deliberate Design.
+                </h1>
+                <p class="text-xl text-muted">
+                    Every decision—from site selection to power architecture—is optimized for AI infrastructure economics and long-term competitive advantage.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Selaqui -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">Why Selaqui, Dehradun?</h2>
+                    <p class="text-muted mb-6">
+                        Location selection for data centers is typically driven by proximity to markets. We optimized for something different: the intersection of power economics, climate advantage, and strategic connectivity.
+                    </p>
+                    <p class="text-muted mb-8">
+                        Selaqui is an established industrial zone under SIDCUL (State Infrastructure and Industrial Development Corporation of Uttarakhand), offering the infrastructure backbone that data centers require.
+                    </p>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h3 class="font-semibold mb-4">Location Coordinates</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">Address</span>
+                                <span class="text-sm text-right">SIDCUL Industrial Area,<br>Selaqui, Dehradun</span>
+                            </div>
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">State</span>
+                                <span>Uttarakhand, India</span>
+                            </div>
+                            <div class="flex justify-between py-2 border-b border-white/5">
+                                <span class="text-muted">PIN Code</span>
+                                <span class="font-mono">248011</span>
+                            </div>
+                            <div class="flex justify-between py-2">
+                                <span class="text-muted">Distance to Delhi</span>
+                                <span class="font-mono">~250 km</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Placeholder -->
+                <div class="bg-rack border border-white/10 rounded-2xl overflow-hidden">
+                    <div class="aspect-[4/3] bg-surface relative">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="w-16 h-16 bg-compute/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                </div>
+                                <p class="font-heading font-semibold text-lg">Selaqui, Dehradun</p>
+                                <p class="text-muted text-sm">Uttarakhand, India</p>
+                            </div>
+                        </div>
+                        <!-- Decorative grid overlay -->
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 1px 1px, rgba(0,240,255,0.3) 1px, transparent 0); background-size: 30px 30px;"></div>
+                        </div>
+                        <!-- Connection lines to Delhi -->
+                        <svg class="absolute inset-0 w-full h-full" viewBox="0 0 400 300">
+                            <line x1="200" y1="150" x2="320" y2="220" stroke="rgba(0,240,255,0.3)" stroke-width="2" stroke-dasharray="5,5"/>
+                            <circle cx="200" cy="150" r="8" fill="#00F0FF"/>
+                            <circle cx="320" cy="220" r="5" fill="rgba(0,240,255,0.5)"/>
+                            <text x="320" y="240" fill="#A1A1AA" font-size="12" text-anchor="middle">Delhi NCR</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-muted">Strategic position: ~4 hours from Delhi NCR by road, with fiber connectivity to major internet exchanges.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Advantages -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-heading text-3xl font-bold mb-12 text-center">Location Advantages</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Power Infrastructure -->
+                <div class="bg-rack border border-energy/30 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-energy/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Power Economics</h3>
+                    <p class="text-sm text-muted mb-4">Uttarakhand offers competitive industrial tariffs. Combined with our hybrid-dynamic architecture, we achieve ~₹5/kWh blended cost.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• Industrial HT connection available</li>
+                        <li>• Group captive solar eligible</li>
+                        <li>• Stable grid with low outage rates</li>
+                    </ul>
+                </div>
+                
+                <!-- Climate -->
+                <div class="bg-rack border border-compute/30 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-compute/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Climate Advantage</h3>
+                    <p class="text-sm text-muted mb-4">Dehradun's moderate climate reduces cooling requirements. Lower ambient temperatures enable 4000+ hours of free cooling annually.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• Avg temp: 15-25°C (annual)</li>
+                        <li>• Free cooling hours: 4000+</li>
+                        <li>• Low humidity variance</li>
+                    </ul>
+                </div>
+                
+                <!-- Connectivity -->
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Network Connectivity</h3>
+                    <p class="text-sm text-muted mb-4">Multiple fiber paths to Delhi IX and Mumbai IX. Latency to Delhi NCR under 10ms, suitable for most AI inference use cases.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• Redundant fiber routes</li>
+                        <li>• Delhi NCR latency: <10ms</li>
+                        <li>• Mumbai latency: ~25ms</li>
+                    </ul>
+                </div>
+                
+                <!-- Industrial Zone -->
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">SIDCUL Industrial Zone</h3>
+                    <p class="text-sm text-muted mb-4">Established industrial infrastructure with existing power, water, and road access. Streamlined approvals for industrial operations.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• Industrial land use approved</li>
+                        <li>• Existing utility infrastructure</li>
+                        <li>• 24/7 industrial operations permitted</li>
+                    </ul>
+                </div>
+                
+                <!-- Talent -->
+                <div class="bg-rack border border-white/10 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Talent Access</h3>
+                    <p class="text-sm text-muted mb-4">Proximity to technical institutions and Delhi NCR talent pool. Lower cost of living attracts quality operations staff.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• IIT Roorkee: ~50 km</li>
+                        <li>• UPES Dehradun: local</li>
+                        <li>• Delhi NCR talent accessible</li>
+                    </ul>
+                </div>
+                
+                <!-- Disaster Resilience -->
+                <div class="bg-rack border border-green-500/30 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Disaster Resilience</h3>
+                    <p class="text-sm text-muted mb-4">Located in seismic zone IV (moderate). Building designed to seismic standards. Not in flood-prone or coastal hazard zones.</p>
+                    <ul class="text-xs text-muted space-y-1">
+                        <li>• Seismic-compliant construction</li>
+                        <li>• Not in flood plain</li>
+                        <li>• Multiple power redundancy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policy & Incentives -->
+    <section class="py-20 border-b border-white/10 bg-gradient-to-b from-transparent via-compute/5 to-transparent">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl font-bold mb-6">Policy & Incentives</h2>
+                    <p class="text-muted mb-6">
+                        Uttarakhand has positioned itself as an IT/ITES destination with supportive policies. Data center infrastructure benefits from both state and central government incentives.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">IT/ITES Policy Benefits</p>
+                                <p class="text-sm text-muted">Capital subsidies, stamp duty exemptions, and power tariff concessions under state IT policy.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">Data Center Policy</p>
+                                <p class="text-sm text-muted">National Data Centre Policy provides infrastructure status and associated benefits.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">Renewable Energy Incentives</p>
+                                <p class="text-sm text-muted">Group captive solar arrangements and green energy procurement benefits.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-6">Compliance Mindset</h3>
+                    <p class="text-muted mb-6">We approach compliance not as a checkbox exercise, but as a foundation for long-term trust with enterprise and government customers.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 p-4 bg-surface rounded-xl">
+                            <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span class="text-sm">ISO 27001 certification pathway</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-surface rounded-xl">
+                            <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span class="text-sm">DPDP Act compliance framework</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-surface rounded-xl">
+                            <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span class="text-sm">SOC 2 Type II readiness</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-surface rounded-xl">
+                            <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span class="text-sm">Green building certification planned</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="font-heading text-3xl font-bold mb-6">Our Approach</h2>
+                <p class="text-muted text-lg">We're building infrastructure for the next decade of AI compute in India. That requires thinking differently about data center fundamentals.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-energy/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Energy-First</h3>
+                    <p class="text-muted text-sm">Energy costs dominate AI infrastructure economics. We designed around this reality from day one, not as an afterthought.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-compute/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">AI-Native</h3>
+                    <p class="text-muted text-sm">Built specifically for GPU-dense workloads. Not a general-purpose data center retrofitted for AI—purpose-designed from the ground up.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-500/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Sovereign</h3>
+                    <p class="text-muted text-sm">Data stays in India. We're building the sovereign AI infrastructure that enterprises and government require.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Visit Our Facility</h2>
+            <p class="text-muted text-lg mb-10">Schedule a site visit to see our infrastructure in person. We welcome investors, enterprise customers, and government partners.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    Schedule a Visit
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

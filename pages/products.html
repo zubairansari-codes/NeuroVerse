@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Portfolio | NeuroVerse</title>
+    <meta name="description" content="GPU-as-a-Service, Training Clusters, RAG-as-a-Service, and Managed AI Platforms. Enterprise and Government compute solutions.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-compute font-medium">Products</a>
+                    <a href="industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-compute font-medium">Products</a>
+                <a href="industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-compute font-mono text-sm mb-4">PRODUCT PORTFOLIO</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    Planned Service<br>Offerings
+                </h1>
+                <p class="text-xl text-muted">
+                    From on-demand inference to dedicated enterprise clusters. Service portfolio designed for diverse AI compute requirements.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-8">
+                
+                <!-- GPU-as-a-Service -->
+                <div class="bg-rack border border-compute/30 rounded-2xl p-8 relative overflow-hidden">
+                    <div class="absolute top-4 right-4">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 rounded-full text-compute text-xs font-medium">
+                            PLANNED - PHASE 1
+                        </span>
+                    </div>
+                    <div class="w-14 h-14 bg-compute/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">GPU-as-a-Service (Inference)</h3>
+                    <p class="text-muted mb-6">On-demand access to L40S inference capacity planned for Phase-1 commissioning. Pay-per-use billing model.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="text-compute font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">Bare-metal GPU access with full root privileges. No virtualization overhead.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-compute font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">AI startups, developers, research teams requiring flexible compute.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-compute font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">SSH access, API endpoints, Jupyter notebooks. Customer choice.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono text-compute">On-Demand / Reserved</p>
+                        </div>
+                        <a href="contact.html" class="text-compute hover:underline text-sm">Express Interest →</a>
+                    </div>
+                </div>
+
+                <!-- Training Clusters -->
+                <div class="bg-rack border border-energy/30 rounded-2xl p-8 relative overflow-hidden">
+                    <div class="absolute top-4 right-4">
+                        <span class="inline-flex items-center px-3 py-1 bg-energy/20 rounded-full text-energy text-xs font-medium">
+                            PHASE 2
+                        </span>
+                    </div>
+                    <div class="w-14 h-14 bg-energy/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">Training Clusters (H100)</h3>
+                    <p class="text-muted mb-6">Dedicated H100 SXM clusters for large-scale model training. NVLink-connected for maximum throughput.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="text-energy font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">Multi-node H100 clusters with 400G InfiniBand. Built for distributed training.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-energy font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">Enterprises, research institutions training foundation models.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-energy font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">Dedicated allocation with managed or self-service options.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono text-energy">Reserved / Contract</p>
+                        </div>
+                        <a href="contact.html" class="text-energy hover:underline text-sm">Join Waitlist →</a>
+                    </div>
+                </div>
+
+                <!-- RAG-as-a-Service -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-white/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">RAG-as-a-Service</h3>
+                    <p class="text-muted mb-6">Managed retrieval-augmented generation. Bring your documents, we handle the infrastructure.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">End-to-end RAG pipeline: ingestion, embedding, vector storage, retrieval, generation.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">Enterprises building internal knowledge systems, customer support AI.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">API access with dedicated vector DB instances. Data stays sovereign.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono">Usage-Based / Subscription</p>
+                        </div>
+                        <a href="contact.html" class="text-compute hover:underline text-sm">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Managed AI Platforms -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-white/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">Managed AI Platforms</h3>
+                    <p class="text-muted mb-6">Turnkey ML platforms deployed on our infrastructure. Focus on models, not ops.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">Pre-configured MLOps stack: experiment tracking, model registry, serving infrastructure.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">ML teams wanting production infrastructure without DevOps overhead.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">Managed Kubernetes with GPU operators, monitoring, autoscaling.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono">Subscription + Compute</p>
+                        </div>
+                        <a href="contact.html" class="text-compute hover:underline text-sm">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Dedicated Enterprise Clusters -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-white/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">Dedicated Enterprise Clusters</h3>
+                    <p class="text-muted mb-6">Private, isolated compute environments for organizations requiring dedicated resources.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">Physically or logically isolated GPU clusters. Custom network configurations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">Banks, healthcare, defense contractors with strict isolation requirements.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">Dedicated racks, private VLANs, customer-controlled access policies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono">Annual Contract</p>
+                        </div>
+                        <a href="contact.html" class="text-compute hover:underline text-sm">Contact Sales →</a>
+                    </div>
+                </div>
+
+                <!-- Government & Research -->
+                <div class="bg-gradient-to-br from-green-500/10 to-compute/10 border border-green-500/30 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-green-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-3">Government & Research Compute</h3>
+                    <p class="text-muted mb-6">Sovereign AI infrastructure for public sector and academic institutions.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-400 font-bold">01</span>
+                            <div>
+                                <p class="font-medium">What It Is</p>
+                                <p class="text-sm text-muted">Compliant infrastructure meeting government security standards. Data sovereignty guaranteed.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-400 font-bold">02</span>
+                            <div>
+                                <p class="font-medium">Who It's For</p>
+                                <p class="text-sm text-muted">Government ministries, PSUs, IITs, research labs, defense organizations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-400 font-bold">03</span>
+                            <div>
+                                <p class="font-medium">How It's Delivered</p>
+                                <p class="text-sm text-muted">GeM compliant procurement. Custom SLAs. Dedicated support.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-muted mb-1">Engagement Model</p>
+                            <p class="font-mono text-green-400">Contract / GeM</p>
+                        </div>
+                        <a href="contact.html" class="text-green-400 hover:underline text-sm">Contact Government Sales →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagement Models -->
+    <section class="py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Engagement Models</h2>
+                <p class="text-muted text-lg max-w-2xl mx-auto">Choose the billing structure that fits your workload patterns.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-rack border border-white/10 rounded-xl p-8 text-center">
+                    <div class="w-16 h-16 bg-compute/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">On-Demand</h3>
+                    <p class="text-muted text-sm mb-6">Pay per hour. No commitment. Spin up when you need, shut down when done.</p>
+                    <p class="font-mono text-compute">Best for: Experimentation</p>
+                </div>
+                
+                <div class="bg-rack border border-energy/30 rounded-xl p-8 text-center">
+                    <div class="w-16 h-16 bg-energy/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Reserved</h3>
+                    <p class="text-muted text-sm mb-6">Commit to 1-3 month blocks. Significant discount vs on-demand. Guaranteed capacity.</p>
+                    <p class="font-mono text-energy">Best for: Production Workloads</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-8 text-center">
+                    <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-3">Contract</h3>
+                    <p class="text-muted text-sm mb-6">Annual agreements with custom terms. Dedicated resources, priority support, SLAs.</p>
+                    <p class="font-mono">Best for: Enterprise Scale</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Find Your Fit</h2>
+            <p class="text-muted text-lg mb-10">Not sure which product or model works for you? Let's discuss your requirements and find the right solution.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    Start a Conversation
+                </a>
+                <a href="industries.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    See Industry Solutions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

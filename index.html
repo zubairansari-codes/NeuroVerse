@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroVerse | Energy-First AI Compute Infrastructure | Dehradun</title>
+    <meta name="description" content="₹105 Crore AI Compute Data Center under development with ~₹5/unit target energy cost. Phase-1 infrastructure deployment in Dehradun. Sovereign AI infrastructure designed for India.">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    
+    <!-- DNS prefetch for performance -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    
+    <!-- Critical CSS - inline for performance -->
+    <style>
+        /* Critical above-the-fold styles */
+        body { margin: 0; background: #050505; color: #f3f4f6; font-family: Inter, sans-serif; }
+        .hero-section { min-height: 100vh; display: flex; align-items: center; }
+        .nav-fixed { position: fixed; top: 0; left: 0; right: 0; z-index: 50; }
+    </style>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load fonts with display swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- SEO and Social Media Meta Tags -->
+    <meta name="keywords" content="AI compute, GPU infrastructure, data center India, NVIDIA H100, L40S, energy efficient, sovereign AI, machine learning infrastructure">
+    <meta name="author" content="NeuroVerse">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://neuroverse.in/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://neuroverse.in/">
+    <meta property="og:title" content="NeuroVerse | Energy-First AI Compute Infrastructure">
+    <meta property="og:description" content="₹105 Crore AI Compute Data Center with ~₹5/unit energy cost. Phase-1 LIVE with NVIDIA L40S. Sovereign AI infrastructure in India.">
+    <meta property="og:image" content="https://neuroverse.in/assets/images/og-image.jpg">
+    <meta property="og:site_name" content="NeuroVerse">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://neuroverse.in/">
+    <meta property="twitter:title" content="NeuroVerse | Energy-First AI Compute Infrastructure">
+    <meta property="twitter:description" content="₹105 Crore AI Compute Data Center with ~₹5/unit energy cost. Phase-1 LIVE with NVIDIA L40S. Sovereign AI infrastructure in India.">
+    <meta property="twitter:image" content="https://neuroverse.in/assets/images/og-image.jpg">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#00F0FF">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="NeuroVerse">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "NeuroVerse",
+      "description": "Energy-First AI Compute Infrastructure",
+      "url": "https://neuroverse.in",
+      "logo": "https://neuroverse.in/assets/images/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SIDCUL Industrial Area, Selaqui",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248011",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-XXXXXXXXXX",
+        "contactType": "customer service",
+        "email": "info@neuroverse.in"
+      },
+      "sameAs": [
+        "https://linkedin.com/company/neuroverse",
+        "https://twitter.com/neuroverse"
+      ]
+    }
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="assets/css/main.css" as="style">
+    <link rel="preload" href="assets/js/main.js" as="script">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="pages/energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="pages/compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="pages/products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="pages/industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="pages/investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="pages/about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="pages/contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="pages/energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="pages/compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="pages/products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="pages/industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="pages/investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="pages/about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="pages/contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20">
+        <div class="absolute inset-0 bg-gradient-to-b from-compute/5 via-transparent to-transparent"></div>
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 1px 1px, rgba(0,240,255,0.15) 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 py-20">
+            <div class="max-w-4xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 border border-compute/30 rounded-full text-compute text-sm font-medium">
+                        Phase-1 Under Development
+                    </span>
+                    <span class="inline-flex items-center gap-2 px-3 py-1 bg-muted/20 border border-muted/30 rounded-full text-muted text-sm font-medium">
+                        Phase-2 Planned
+                    </span>
+                </div>
+                
+                <h1 class="font-heading text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Energy-First<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-compute to-energy">AI Compute Infrastructure</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-muted max-w-2xl mb-10">
+                    Sovereign AI data center designed with hybrid-dynamic power architecture. 
+                    Engineered to deliver enterprise AI compute at <span class="text-energy font-mono">~₹5/unit</span> vs industry average of ₹7.2.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 mb-16">
+                    <a href="pages/contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                        Engage with NeuroVerse
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                    <a href="pages/investors.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                        Investment Overview
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Key Metrics -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-rack/50 backdrop-blur border border-white/10 rounded-xl p-6">
+                    <p class="font-mono text-3xl md:text-4xl font-bold text-compute">₹105Cr</p>
+                    <p class="text-muted text-sm mt-1">Total Project Value</p>
+                </div>
+                <div class="bg-rack/50 backdrop-blur border border-white/10 rounded-xl p-6">
+                    <p class="font-mono text-3xl md:text-4xl font-bold text-energy">~₹5/unit</p>
+                    <p class="text-muted text-sm mt-1">Target Energy Cost</p>
+                </div>
+                <div class="bg-rack/50 backdrop-blur border border-white/10 rounded-xl p-6">
+                    <p class="font-mono text-3xl md:text-4xl font-bold">64×</p>
+                    <p class="text-muted text-sm mt-1">H100 SXM (Phase-2)</p>
+                </div>
+                <div class="bg-rack/50 backdrop-blur border border-white/10 rounded-xl p-6">
+                    <p class="font-mono text-3xl md:text-4xl font-bold">~1.27</p>
+                    <p class="text-muted text-sm mt-1">Target PUE (Projected)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Energy Cost Comparison -->
+    <section class="py-24 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">The Energy Advantage</h2>
+                <p class="text-muted text-lg max-w-2xl mx-auto">Our hybrid-dynamic power architecture delivers 30%+ cost savings compared to industry standard.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- Cost Comparison Chart -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-8">Energy Cost per kWh</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm">NeuroVerse (Hybrid-Dynamic)</span>
+                                <span class="font-mono text-compute">₹5.00</span>
+                            </div>
+                            <div class="h-8 bg-surface rounded-lg overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-compute to-compute/60 rounded-lg" style="width: 69%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm">Industry Average (Grid-Only)</span>
+                                <span class="font-mono text-muted">₹7.20</span>
+                            </div>
+                            <div class="h-8 bg-surface rounded-lg overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-muted to-muted/60 rounded-lg" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm">Metro Cities (Peak Tariff)</span>
+                                <span class="font-mono text-muted">₹9.00+</span>
+                            </div>
+                            <div class="h-8 bg-surface rounded-lg overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-red-500/60 to-red-500/30 rounded-lg" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-energy/20 rounded-xl flex items-center justify-center">
+                                <span class="font-mono text-energy font-bold">~30%</span>
+                            </div>
+                            <p class="text-sm text-muted">Projected reduction in electricity cost compared to unoptimized, grid-only industrial data centers under Uttarakhand HT tariffs.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 24-Hour Energy Optimization Strategy -->
+                <div class="bg-rack border border-white/10 rounded-2xl p-8">
+                    <h3 class="font-heading text-xl font-semibold mb-4">24-Hour Energy Optimization Strategy</h3>
+                    <p class="text-sm text-muted mb-6">Thermal Energy Storage shifts cooling energy across tariff windows; compute workloads remain continuous.</p>
+                    <div class="relative">
+                        <!-- Simplified cycle diagram -->
+                        <div class="grid grid-cols-3 gap-4 mb-6">
+                            <div class="text-center p-4 bg-surface rounded-xl border border-compute/20">
+                                <div class="w-12 h-12 mx-auto mb-3 bg-compute/20 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                    </svg>
+                                </div>
+                                <p class="text-xs text-muted mb-1">00:00 - 06:00</p>
+                                <p class="text-sm font-medium">Off-Peak Grid</p>
+                                <p class="text-xs text-muted mt-1">Lowest tariff window</p>
+                            </div>
+                            <div class="text-center p-4 bg-surface rounded-xl border border-energy/20">
+                                <div class="w-12 h-12 mx-auto mb-3 bg-energy/20 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                    </svg>
+                                </div>
+                                <p class="text-xs text-muted mb-1">06:00 - 18:00</p>
+                                <p class="text-sm font-medium">Solar + TES Charging</p>
+                                <p class="text-xs text-muted mt-1">Renewable generation</p>
+                            </div>
+                            <div class="text-center p-4 bg-surface rounded-xl border border-white/20">
+                                <div class="w-12 h-12 mx-auto mb-3 bg-white/10 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                                    </svg>
+                                </div>
+                                <p class="text-xs text-muted mb-1">18:00 - 24:00</p>
+                                <p class="text-sm font-medium">TES Discharge + Grid</p>
+                                <p class="text-xs text-muted mt-1">Peak tariff mitigation</p>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <a href="pages/energy.html" class="inline-flex items-center gap-2 text-compute hover:underline">
+                                View Full Energy Architecture
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase Overview -->
+    <section class="py-24 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Phased Deployment Strategy</h2>
+                <p class="text-muted text-lg max-w-2xl mx-auto">Capital-efficient execution with Phase-1 establishing energy infrastructure and operational foundation.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Phase 1 -->
+                <div class="relative bg-rack border border-compute/30 rounded-2xl p-8 overflow-hidden">
+                    <div class="absolute top-4 right-4">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 bg-compute/20 rounded-full text-compute text-sm font-medium">
+                            UNDER DEVELOPMENT
+                        </span>
+                    </div>
+                    <div class="mb-6">
+                        <p class="text-muted text-sm mb-1">PHASE 1</p>
+                        <h3 class="font-heading text-2xl font-bold">Energy Infrastructure + Data Hall</h3>
+                    </div>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-compute mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>Hybrid-Dynamic power infrastructure deployment</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-compute mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>Data hall with inference-ready architecture</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-compute mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>Thermal Energy Storage (TES) system</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-compute mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>NVIDIA L40S inference platform planned</p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/10">
+                        <p class="font-mono text-3xl font-bold text-compute">₹55 Cr</p>
+                        <p class="text-muted text-sm">Phase-1 Capital</p>
+                    </div>
+                </div>
+                
+                <!-- Phase 2 -->
+                <div class="relative bg-rack border border-energy/30 rounded-2xl p-8 overflow-hidden">
+                    <div class="absolute top-4 right-4">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 bg-energy/20 rounded-full text-energy text-sm font-medium">
+                            PLANNED
+                        </span>
+                    </div>
+                    <div class="mb-6">
+                        <p class="text-muted text-sm mb-1">PHASE 2</p>
+                        <h3 class="font-heading text-2xl font-bold">AI Training Expansion</h3>
+                    </div>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-energy mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>64× NVIDIA H100 SXM training cluster</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-energy mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>400G InfiniBand interconnect</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-energy mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>Liquid cooling infrastructure</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-energy mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <p>Enterprise & research workloads</p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/10">
+                        <p class="font-mono text-3xl font-bold text-energy">₹50 Cr</p>
+                        <p class="text-muted text-sm">Expansion Capital</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compute Platform Preview -->
+    <section class="py-24 border-t border-white/10 bg-gradient-to-b from-transparent via-compute/5 to-transparent">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Enterprise-Grade AI Compute</h2>
+                    <p class="text-muted text-lg mb-8">Infrastructure designed for demanding AI workloads. From real-time inference to large-scale model training.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center gap-4 p-4 bg-rack rounded-xl border border-white/10">
+                            <div class="w-12 h-12 bg-compute/20 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">NVIDIA L40S Platform</p>
+                                <p class="text-sm text-muted">Inference architecture with 48GB VRAM per GPU</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-rack rounded-xl border border-white/10">
+                            <div class="w-12 h-12 bg-energy/20 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">H100 SXM Training (Phase-2)</p>
+                                <p class="text-sm text-muted">80GB HBM3 with NVLink connectivity</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="pages/compute.html" class="inline-flex items-center gap-2 text-compute hover:underline">
+                        Explore AI Compute Platform
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="relative">
+                    <!-- GPU Rack Diagram -->
+                    <div class="bg-rack border border-white/10 rounded-2xl p-6">
+                        <div class="grid grid-cols-4 gap-2">
+                            <!-- Simulated GPU rack -->
+                            <div class="col-span-4 mb-4 pb-4 border-b border-white/10">
+                                <p class="text-xs text-muted font-mono">RACK-01 / H100-CLUSTER</p>
+                            </div>
+                            <!-- GPU Units -->
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <div class="aspect-[3/1] bg-surface rounded border border-compute/30 flex items-center justify-center">
+                                <span class="text-[10px] font-mono text-compute">H100</span>
+                            </div>
+                            <!-- Network Switch -->
+                            <div class="col-span-4 mt-4 pt-4 border-t border-white/10">
+                                <div class="bg-energy/10 border border-energy/30 rounded p-2 text-center">
+                                    <span class="text-xs font-mono text-energy">400G InfiniBand Switch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Engage with NeuroVerse</h2>
+            <p class="text-muted text-lg mb-10 max-w-2xl mx-auto">Infrastructure investors, enterprise customers, and government partners are invited to explore collaboration opportunities.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="pages/contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    Contact NeuroVerse
+                </a>
+                <a href="pages/investors.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    Investment Information
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="py-12 bg-surface/50 border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="bg-rack border border-white/10 rounded-xl p-6">
+                <h4 class="font-semibold text-sm mb-3 text-muted">Important Disclaimer</h4>
+                <p class="text-xs text-muted leading-relaxed">
+                    All performance metrics, cost projections, efficiency targets (including PUE and energy costs), and technical specifications presented on this website represent planned design assumptions and engineering projections for the NeuroVerse AI data center project currently under development. Phase-1 infrastructure is not yet operational. Actual performance, costs, and specifications are subject to final engineering, regulatory approvals, commissioning, and operating conditions. Energy cost projections are based on current Uttarakhand HT tariff structures, group captive solar arrangements, and thermal energy storage optimization models, which may vary based on regulatory changes and actual operating patterns. No revenue is currently being generated. This information is provided for evaluation purposes and should not be construed as a guarantee of future performance or returns.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="pages/energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="pages/compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="pages/products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="pages/about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="pages/industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="pages/investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="pages/contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="pages/contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load JavaScript asynchronously -->
+    <script src="assets/js/main.js" async></script>
+    
+    <!-- Analytics placeholder - replace with actual tracking code -->
+    <script>
+        // Google Analytics or other analytics code would go here
+        // Example: gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</body>
+</html>

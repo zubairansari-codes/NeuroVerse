@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Partnership | NeuroVerse</title>
+    <meta name="description" content="Connect with NeuroVerse for investor inquiries, enterprise compute needs, or government partnerships.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="industries.html" class="text-sm text-muted hover:text-compute transition-colors">Industries</a>
+                    <a href="investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="industries.html" class="block py-2 text-muted hover:text-compute">Industries</a>
+                <a href="investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-12 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-compute font-mono text-sm mb-4">CONTACT</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    Let's Talk
+                </h1>
+                <p class="text-xl text-muted">
+                    Whether you're exploring investment, need enterprise compute, or represent a government body—we're here to discuss how NeuroVerse can serve your needs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Forms -->
+    <section class="py-20" id="partnership">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- Investor Inquiry -->
+                <div class="bg-rack border border-energy/30 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-energy/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h2 class="font-heading text-2xl font-bold mb-2">Investors</h2>
+                    <p class="text-muted text-sm mb-6">Request information memorandum, financial projections, or schedule an investor call.</p>
+                    
+                    <form class="space-y-4" id="investor-form">
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Full Name *</label>
+                            <input type="text" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-energy focus:outline-none transition-colors" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Email *</label>
+                            <input type="email" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-energy focus:outline-none transition-colors" placeholder="you@firm.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Organization</label>
+                            <input type="text" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-energy focus:outline-none transition-colors" placeholder="Fund / Family Office / etc.">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Investment Size Range</label>
+                            <select class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white focus:border-energy focus:outline-none transition-colors">
+                                <option value="">Select range</option>
+                                <option value="1-5">₹1-5 Cr</option>
+                                <option value="5-10">₹5-10 Cr</option>
+                                <option value="10-25">₹10-25 Cr</option>
+                                <option value="25+">₹25+ Cr</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Message</label>
+                            <textarea rows="3" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-energy focus:outline-none transition-colors resize-none" placeholder="Tell us about your investment thesis..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-energy text-void font-semibold py-3 rounded-lg hover:bg-energy/90 transition-colors">
+                            Request Information
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Enterprise Customer -->
+                <div class="bg-rack border border-compute/30 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-compute/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h2 class="font-heading text-2xl font-bold mb-2">Enterprise</h2>
+                    <p class="text-muted text-sm mb-6">Explore GPU compute, training clusters, or managed AI platforms for your organization.</p>
+                    
+                    <form class="space-y-4" id="enterprise-form">
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Full Name *</label>
+                            <input type="text" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-compute focus:outline-none transition-colors" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Work Email *</label>
+                            <input type="email" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-compute focus:outline-none transition-colors" placeholder="you@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Company</label>
+                            <input type="text" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-compute focus:outline-none transition-colors" placeholder="Company name">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Use Case</label>
+                            <select class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white focus:border-compute focus:outline-none transition-colors">
+                                <option value="">Select use case</option>
+                                <option value="inference">LLM / Inference</option>
+                                <option value="training">Model Training</option>
+                                <option value="rag">RAG Systems</option>
+                                <option value="dedicated">Dedicated Cluster</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Requirements</label>
+                            <textarea rows="3" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-compute focus:outline-none transition-colors resize-none" placeholder="Describe your compute requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-compute text-void font-semibold py-3 rounded-lg hover:bg-compute/90 transition-colors">
+                            Get in Touch
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Government Partnership -->
+                <div class="bg-rack border border-green-500/30 rounded-2xl p-8">
+                    <div class="w-14 h-14 bg-green-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"/>
+                        </svg>
+                    </div>
+                    <h2 class="font-heading text-2xl font-bold mb-2">Government</h2>
+                    <p class="text-muted text-sm mb-6">Sovereign AI infrastructure for government and public sector organizations.</p>
+                    
+                    <form class="space-y-4" id="government-form">
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Full Name *</label>
+                            <input type="text" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-green-400 focus:outline-none transition-colors" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Official Email *</label>
+                            <input type="email" required class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-green-400 focus:outline-none transition-colors" placeholder="you@gov.in">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Department / Ministry</label>
+                            <input type="text" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-green-400 focus:outline-none transition-colors" placeholder="Organization name">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Project Type</label>
+                            <select class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white focus:border-green-400 focus:outline-none transition-colors">
+                                <option value="">Select type</option>
+                                <option value="research">Research Computing</option>
+                                <option value="nlp">NLP / Bhashini</option>
+                                <option value="security">Security / Analytics</option>
+                                <option value="digitization">Digitization</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-muted mb-2">Requirements</label>
+                            <textarea rows="3" class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-muted focus:border-green-400 focus:outline-none transition-colors resize-none" placeholder="Describe your project requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-green-500 text-void font-semibold py-3 rounded-lg hover:bg-green-500/90 transition-colors">
+                            Initiate Discussion
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Location</h3>
+                    <p class="text-sm text-muted">SIDCUL Industrial Area<br>Selaqui, Dehradun<br>Uttarakhand 248011</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Email</h3>
+                    <p class="text-sm text-muted">General: info@neuroverse.in<br>Investors: invest@neuroverse.in<br>Sales: sales@neuroverse.in</p>
+                </div>
+                
+                <div class="bg-rack border border-white/10 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Response Time</h3>
+                    <p class="text-sm text-muted">We typically respond within<br>24-48 business hours.<br>Priority for qualified investors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Form submission handling
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const btn = this.querySelector('button[type="submit"]');
+                const originalText = btn.textContent;
+                btn.textContent = 'Submitting...';
+                btn.disabled = true;
+                
+                // Simulate submission
+                setTimeout(() => {
+                    btn.textContent = 'Submitted!';
+                    btn.classList.add('bg-green-500');
+                    setTimeout(() => {
+                        btn.textContent = originalText;
+                        btn.classList.remove('bg-green-500');
+                        btn.disabled = false;
+                        this.reset();
+                    }, 2000);
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>

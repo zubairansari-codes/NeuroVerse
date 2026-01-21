@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industries & Customers | NeuroVerse</title>
+    <meta name="description" content="AI compute solutions for Government, FinTech, Healthcare, Retail, EdTech, and AI Startups. Data sovereignty and compliance-ready infrastructure.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#050505',
+                        rack: '#121212',
+                        compute: '#00F0FF',
+                        energy: '#FFD700',
+                        surface: '#1a1a1a',
+                        muted: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        heading: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="bg-void text-gray-100 font-body antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-void/80 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight">NeuroVerse</span>
+                </a>
+                
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="energy.html" class="text-sm text-muted hover:text-compute transition-colors">Energy Architecture</a>
+                    <a href="compute.html" class="text-sm text-muted hover:text-compute transition-colors">AI Compute</a>
+                    <a href="products.html" class="text-sm text-muted hover:text-compute transition-colors">Products</a>
+                    <a href="industries.html" class="text-sm text-compute font-medium">Industries</a>
+                    <a href="investors.html" class="text-sm text-muted hover:text-compute transition-colors">Investors</a>
+                    <a href="about.html" class="text-sm text-muted hover:text-compute transition-colors">About</a>
+                    <a href="contact.html" class="px-5 py-2.5 bg-compute text-void font-medium text-sm rounded-lg hover:bg-compute/90 transition-colors">Talk to Us</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-rack border-t border-white/10">
+            <div class="px-6 py-4 space-y-3">
+                <a href="energy.html" class="block py-2 text-muted hover:text-compute">Energy Architecture</a>
+                <a href="compute.html" class="block py-2 text-muted hover:text-compute">AI Compute</a>
+                <a href="products.html" class="block py-2 text-muted hover:text-compute">Products</a>
+                <a href="industries.html" class="block py-2 text-compute font-medium">Industries</a>
+                <a href="investors.html" class="block py-2 text-muted hover:text-compute">Investors</a>
+                <a href="about.html" class="block py-2 text-muted hover:text-compute">About</a>
+                <a href="contact.html" class="block py-3 mt-2 text-center bg-compute text-void font-medium rounded-lg">Talk to Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <p class="text-compute font-mono text-sm mb-4">INDUSTRIES</p>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold mb-6">
+                    AI Compute for<br>Every Sector
+                </h1>
+                <p class="text-xl text-muted">
+                    From government digital transformation to startup scaling. Infrastructure designed for India's diverse AI landscape.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Grid -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <!-- Government & PSU -->
+            <div class="mb-16 pb-16 border-b border-white/10">
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">Government & PSU</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            Sovereign AI infrastructure for national digital transformation. Data residency guaranteed within Indian jurisdiction. GeM-compliant procurement pathways.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-green-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Citizen service automation with multilingual LLMs</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-green-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Document intelligence for administrative digitization</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-green-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Surveillance and security analytics</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-green-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">National AI mission research infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-green-500/10 to-transparent border border-green-500/30 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-green-400">Why NeuroVerse for Government</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">100% data sovereignty—no cross-border transfer</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">GeM registered for compliant procurement</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Isolated infrastructure for sensitive workloads</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Custom SLAs and dedicated support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FinTech -->
+            <div class="mb-16 pb-16 border-b border-white/10">
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-compute/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">FinTech</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            AI-powered financial services require low-latency inference and strict data controls. We provide infrastructure that meets RBI data localization requirements.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-compute rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Real-time fraud detection at transaction scale</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-compute rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Credit underwriting with alternative data</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-compute rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">KYC automation and document verification</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-compute rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Conversational banking assistants</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-compute">Why NeuroVerse for FinTech</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">RBI data localization compliant</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Sub-10ms inference latency for real-time decisions</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Encrypted data at rest and in transit</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-compute" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">SOC 2 and ISO 27001 audit-ready</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Healthcare AI -->
+            <div class="mb-16 pb-16 border-b border-white/10">
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-red-500/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">Healthcare AI</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            Medical AI requires infrastructure that meets healthcare data protection standards. Train diagnostic models and deploy clinical decision support on sovereign infrastructure.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Medical imaging analysis (radiology, pathology)</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Drug discovery molecular simulations</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Clinical trial matching and optimization</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Patient record summarization and coding</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-red-400">Why NeuroVerse for Healthcare</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">DPDP Act and health data protection compliant</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Isolated compute for PHI workloads</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">High-memory GPUs for medical imaging</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Audit trails and access logging</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Retail & E-commerce -->
+            <div class="mb-16 pb-16 border-b border-white/10">
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">Retail & E-commerce</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            Personalization at scale requires inference capacity that can handle traffic spikes. Our infrastructure scales with your demand patterns.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-purple-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Real-time product recommendations</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-purple-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Visual search and image similarity</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-purple-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Dynamic pricing optimization</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-purple-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Conversational commerce chatbots</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-purple-400">Why NeuroVerse for Retail</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Elastic scaling for traffic spikes</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Cost-effective inference at ₹5/kWh</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Sub-100ms latency for user-facing AI</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Pay-per-use for seasonal workloads</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EdTech & Research -->
+            <div class="mb-16 pb-16 border-b border-white/10">
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-blue-500/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">EdTech & Research</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            Academic and research institutions need affordable access to high-end compute. We offer research pricing and support for academic workloads.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Foundation model research and training</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Adaptive learning systems</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Scientific computing and simulations</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Automated content generation and assessment</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-rack border border-white/10 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-blue-400">Why NeuroVerse for Research</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Academic and research institution pricing</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">H100 clusters for training experiments</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Collaboration with IITs and research labs</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-surface rounded-lg">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Grant-compatible billing and reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Startups -->
+            <div>
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-energy/20 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading text-2xl font-bold">AI Startups</h2>
+                        </div>
+                        <p class="text-muted mb-6">
+                            Building the next breakthrough requires compute that doesn't break the bank. We offer startup-friendly pricing with the ability to scale as you grow.
+                        </p>
+                        
+                        <h4 class="font-semibold mb-4">Use Cases</h4>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-energy rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">MVP development and rapid prototyping</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-energy rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Model fine-tuning and experimentation</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-energy rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Production inference for early customers</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 bg-energy rounded-full mt-2"></div>
+                                <p class="text-sm text-muted">Scaling compute as funding grows</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-energy/10 to-transparent border border-energy/30 rounded-xl p-6">
+                        <h4 class="font-semibold mb-4 text-energy">Why NeuroVerse for Startups</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">30% lower costs than hyperscalers</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">No minimum commitment—pay as you go</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Technical support from AI practitioners</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-void/50 rounded-lg">
+                                <svg class="w-5 h-5 text-energy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span class="text-sm">Startup credits program (apply now)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Let's Discuss Your Use Case</h2>
+            <p class="text-muted text-lg mb-10">Every industry has unique requirements. Tell us about your workload and we'll design the right solution.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-compute text-void font-semibold rounded-lg hover:bg-compute/90 transition-colors">
+                    Start a Conversation
+                </a>
+                <a href="products.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/5 transition-colors">
+                    View Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-compute to-energy rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-void" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-bold text-xl">NeuroVerse</span>
+                    </div>
+                    <p class="text-muted text-sm">Energy-first AI compute infrastructure. Selaqui, Dehradun, Uttarakhand, India.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Infrastructure</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="energy.html" class="hover:text-compute transition-colors">Energy Architecture</a></li>
+                        <li><a href="compute.html" class="hover:text-compute transition-colors">AI Compute Platform</a></li>
+                        <li><a href="products.html" class="hover:text-compute transition-colors">Product Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="about.html" class="hover:text-compute transition-colors">About & Location</a></li>
+                        <li><a href="industries.html" class="hover:text-compute transition-colors">Industries</a></li>
+                        <li><a href="investors.html" class="hover:text-compute transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm text-muted">
+                        <li><a href="contact.html" class="hover:text-compute transition-colors">Contact Us</a></li>
+                        <li><a href="contact.html#partnership" class="hover:text-compute transition-colors">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-muted">© 2026 NeuroVerse. All rights reserved.</p>
+                <p class="text-sm text-muted">SIDCUL Industrial Area, Selaqui, Dehradun, Uttarakhand 248011</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

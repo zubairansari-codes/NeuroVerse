@@ -1,0 +1,34 @@
+{
+  "name": "neuroverse-website",
+  "version": "1.0.0",
+  "description": "NeuroVerse AI Compute Infrastructure Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/index.html",
+    "build": "npm run optimize && npm run minify",
+    "optimize": "imagemin 'assets/images/**/*.{jpg,jpeg,png,gif,svg}' --out-dir=dist/assets/images",
+    "minify": "html-minifier --input-dir . --output-dir dist --file-ext html --remove-comments --collapse-whitespace --minify-css --minify-js",
+    "lighthouse": "lighthouse http://localhost:3000 --output html --output-path ./lighthouse-report.html",
+    "test": "echo \"No tests specified\" && exit 0",
+    "deploy": "npm run build && echo 'Ready for deployment'",
+    "serve": "http-server dist -p 8080 -c-1"
+  },
+  "keywords": [
+    "ai",
+    "compute",
+    "infrastructure",
+    "data-center",
+    "gpu",
+    "india"
+  ],
+  "author": "NeuroVerse",
+  "license": "MIT",
+  "devDependencies": {
+    "html-minifier": "^4.0.0",
+    "http-server": "^14.1.1",
+    "imagemin": "^8.0.1",
+    "imagemin-cli": "^7.0.0",
+    "lighthouse": "^10.4.0",
+    "live-server": "^1.2.2"
+  }
+}
